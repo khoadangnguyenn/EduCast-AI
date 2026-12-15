@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EduCast-AI results</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>EduCast-AI</h1>
+    <p class="sub">Pass prediction from lab reports: LightGBM, XGBoost and CatBoost, blended 0.35 / 0.35 / 0.30. Numbers come from <code>main_logged.py</code> (7-fold stratified CV).</p>
+  </header>
+
+  <section class="cards" id="cards"></section>
+
+  <section>
+    <h2>AUPRC per fold</h2>
+    <div class="legend" id="legend"></div>
+    <div class="chart" id="folds"></div>
+  </section>
+
+  <section id="hist-s">
+    <h2>Predicted pass probability, test students</h2>
+    <div class="chart" id="hist"></div>
+  </section>
+
+  <section id="students">
+    <h2>Students</h2>
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search student ID" aria-label="Search student ID">
+      <label class="thr">At-risk below <output id="thrv">0.50</output>
+        <input id="thr" type="range" min="0" max="1" step="0.01" value="0.5"></label>
+      <label class="chk"><input id="risk" type="checkbox"> Show only at-risk</label>
+    </div>
+    <p class="meta" id="count"></p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th data-k="id">Student ID <i></i></th><th data-k="p" class="num">Pass probability <i></i></th><th>Status</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
