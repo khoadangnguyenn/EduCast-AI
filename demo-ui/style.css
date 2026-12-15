@@ -1,0 +1,30 @@
+:root{--accent:#2563eb;--bg:#f7f8fa;--card:#fff;--ink:#16202e;--mute:#6b7686;--line:#e4e8ee;--risk:#c2410c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:32px 20px 64px}
+h1{margin:0;font-size:32px}h2{font-size:18px;margin:0 0 12px}
+.sub{color:var(--mute);margin:6px 0 24px;max-width:70ch}
+code{background:#eef1f6;padding:1px 5px;border-radius:4px;font-size:.9em}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:20px}
+section.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;background:none;border:0;padding:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card b{display:block;font-size:34px;line-height:1.1;color:var(--accent)}
+.card span{color:var(--mute);font-size:14px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin-bottom:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.chart svg{width:100%;height:auto;display:block}
+.controls{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+input[type=search]{flex:1 1 220px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;font:inherit}
+.thr,.chk{font-size:14px;color:var(--mute);display:flex;gap:8px;align-items:center}
+input[type=range]{accent-color:var(--accent)}
+.meta{color:var(--mute);font-size:14px;margin:12px 0 8px}
+.tablewrap{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{position:sticky;top:0;background:#f1f4f9;cursor:pointer;user-select:none;white-space:nowrap}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+td:first-child{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;word-break:break-all}
+.tag{padding:2px 8px;border-radius:99px;font-size:12px;background:#e8f0fe;color:var(--accent)}
+.tag.risk{background:#ffedd5;color:var(--risk)}
+.tag.imp{background:#eee;color:var(--mute)}
+@media(max-width:700px){section.cards{grid-template-columns:repeat(2,1fr)}h1{font-size:26px}.card b{font-size:28px}}

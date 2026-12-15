@@ -51,3 +51,16 @@ The system leverages ensemble learning with gradient boosting models to optimize
 - Add deep learning models (LSTM for sequence modeling)  
 - Feature selection & dimensionality reduction  
 - Real-time prediction system  
+
+---
+
+## Demo UI
+
+A small dashboard over the real outputs of `main_logged.py`: per-fold AUPRC of LightGBM, XGBoost, CatBoost and the blend, the out-of-fold blend AUPRC, and a searchable, sortable table of predicted pass probabilities with an at-risk filter.
+
+```bash
+python demo-ui/export_results.py --run   # runs main_logged.py (about 35 s) and writes demo-ui/results.json
+python demo-ui/serve.py                  # open http://127.0.0.1:8000
+```
+
+`demo-ui/results.json` is already included, from the logged run of 2026-12-15. Use `--log <file>` instead of `--run` to export from a saved stdout log.
